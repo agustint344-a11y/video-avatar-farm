@@ -1,0 +1,3420 @@
+{
+  "slug": "mateo-las-humedades-casa",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 51535,
+  "audioSrc": "mateo-las-humedades-casa.mp3",
+  "avatarSrc": "mateo-las-humedades-casa_avatar.mp4",
+  "avatarSegs": [
+    {
+      "from": 1349,
+      "dur": 326,
+      "clip": 0
+    },
+    {
+      "from": 3568,
+      "dur": 205,
+      "clip": 326
+    },
+    {
+      "from": 4298,
+      "dur": 537,
+      "clip": 531
+    },
+    {
+      "from": 11191,
+      "dur": 268,
+      "clip": 1068
+    },
+    {
+      "from": 18611,
+      "dur": 253,
+      "clip": 1336
+    },
+    {
+      "from": 28237,
+      "dur": 730,
+      "clip": 1589
+    },
+    {
+      "from": 32921,
+      "dur": 173,
+      "clip": 2319
+    },
+    {
+      "from": 36539,
+      "dur": 287,
+      "clip": 2492
+    },
+    {
+      "from": 44869,
+      "dur": 346,
+      "clip": 2779
+    },
+    {
+      "from": 49555,
+      "dur": 753,
+      "clip": 3125
+    },
+    {
+      "from": 50425,
+      "dur": 401,
+      "clip": 3878
+    },
+    {
+      "from": 51013,
+      "dur": 513,
+      "clip": 4279
+    }
+  ],
+  "broll": [
+    {
+      "from": 0,
+      "dur": 102,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s01.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 102,
+      "dur": 62,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s02.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 164,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s03.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 297,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s04.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 410,
+      "dur": 54,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s05.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 464,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s06.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 544,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s07.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 604,
+      "dur": 171,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s08.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 775,
+      "dur": 169,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s09.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 944,
+      "dur": 185,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s10.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 1129,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s11.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 1226,
+      "dur": 58,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s12.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 1284,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s13.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 1675,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s15.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 1817,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s16.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 1925,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s17.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 2271,
+      "dur": 149,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s19.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 2420,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s21.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 2530,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s22.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 2617,
+      "dur": 150,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s23.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 2767,
+      "dur": 81,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s24.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 3118,
+      "dur": 168,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s27.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 3286,
+      "dur": 132,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s28.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 3418,
+      "dur": 150,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s29.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 3773,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s30.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 3836,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s31.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 3946,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s32.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 4054,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s33.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 4138,
+      "dur": 160,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s34.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 4835,
+      "dur": 26,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s35.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 5191,
+      "dur": 170,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s37.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 5601,
+      "dur": 54,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s39.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 5655,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s40.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 5768,
+      "dur": 218,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s41.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 5986,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s42.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 6073,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s43.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 6190,
+      "dur": 132,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s44.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 6322,
+      "dur": 49,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s46.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 6371,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s47.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 6423,
+      "dur": 191,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s48.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 6614,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s49.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 6698,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s50.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 6770,
+      "dur": 212,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s51.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 6982,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s52.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 7115,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s53.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 7163,
+      "dur": 150,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s54.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 7313,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s55.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 7469,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s56.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 7605,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s57.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 7703,
+      "dur": 197,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s58.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 7900,
+      "dur": 186,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s59.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 8086,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s60.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 8203,
+      "dur": 201,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s61.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 8404,
+      "dur": 155,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s62.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 8559,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s63.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 8660,
+      "dur": 78,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s64.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 8738,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s65.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 8810,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s66.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 8897,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s67.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 9017,
+      "dur": 78,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s68.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 9095,
+      "dur": 96,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s69.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 9191,
+      "dur": 126,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s70.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 9317,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s71.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 9380,
+      "dur": 162,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s72.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 9542,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s73.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 9650,
+      "dur": 195,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s74.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 9845,
+      "dur": 183,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s76.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 10028,
+      "dur": 129,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s77.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 10157,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s78.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 10216,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s79.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 10283,
+      "dur": 138,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s80.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 10421,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s81.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 10534,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s82.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 10667,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s83.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 10795,
+      "dur": 174,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s84.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 10969,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s85.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 11073,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s86.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 11139,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s87.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 11459,
+      "dur": 102,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s88.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 11561,
+      "dur": 135,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s89.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 11696,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s90.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 11847,
+      "dur": 262,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s91.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 12109,
+      "dur": 236,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s94.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 12345,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s95.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 12410,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s96.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 12538,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s97.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 12886,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s100.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 13037,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s101.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 13100,
+      "dur": 61,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s102.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 13161,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s103.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 13291,
+      "dur": 57,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s104.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 13348,
+      "dur": 154,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s105.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 13502,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s106.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 13578,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s107.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 13664,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s108.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 13761,
+      "dur": 148,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s109.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 13909,
+      "dur": 197,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s110.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 14106,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s111.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 14207,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s112.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 14283,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s113.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 14400,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s114.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 14482,
+      "dur": 153,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s115.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 14635,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s116.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 14705,
+      "dur": 200,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s117.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 14905,
+      "dur": 64,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s118.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 14969,
+      "dur": 99,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s119.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 15068,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s120.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 15172,
+      "dur": 77,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s121.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 15519,
+      "dur": 92,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s123.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 15611,
+      "dur": 95,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s124.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 15706,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s125.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 15848,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s126.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 15953,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s127.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 16095,
+      "dur": 131,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s128.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 16226,
+      "dur": 213,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s130.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 16439,
+      "dur": 118,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s131.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 16557,
+      "dur": 96,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s132.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 16653,
+      "dur": 89,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s133.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 16742,
+      "dur": 78,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s134.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 16820,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s135.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 16960,
+      "dur": 126,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s136.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 17086,
+      "dur": 219,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s137.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 17305,
+      "dur": 90,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s138.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 17395,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s139.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 17443,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s140.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 17606,
+      "dur": 95,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s141.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 17701,
+      "dur": 172,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s142.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 17873,
+      "dur": 222,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s143.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 18095,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s145.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 18207,
+      "dur": 92,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s146.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 18299,
+      "dur": 184,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s147.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 18483,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s148.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 18864,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s149.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 18972,
+      "dur": 123,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s151.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 19095,
+      "dur": 161,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s152.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 19256,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s153.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 19654,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s156.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 19796,
+      "dur": 177,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s157.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 19973,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s158.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 20077,
+      "dur": 62,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s159.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 20139,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s160.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 20285,
+      "dur": 204,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s162.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 20759,
+      "dur": 138,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s165.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 20897,
+      "dur": 96,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s166.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 20993,
+      "dur": 206,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s167.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 21199,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s168.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 21292,
+      "dur": 83,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s169.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 21375,
+      "dur": 49,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s170.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 21424,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s171.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 21580,
+      "dur": 233,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s172.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 21813,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s173.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 21869,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s174.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 21999,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s175.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 22066,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s176.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 22190,
+      "dur": 71,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s177.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 22261,
+      "dur": 132,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s178.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 22393,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s179.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 22503,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s180.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 22923,
+      "dur": 121,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s184.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 23044,
+      "dur": 121,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s185.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 23165,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s186.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 23277,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s187.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 23386,
+      "dur": 199,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s188.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 23585,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s189.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 23669,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s190.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 23781,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s191.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 23932,
+      "dur": 185,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s192.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 24117,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s193.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 24273,
+      "dur": 62,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s194.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 24335,
+      "dur": 203,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s195.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 24538,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s196.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 24639,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s197.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 24802,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s198.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 24938,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s199.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 25031,
+      "dur": 94,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s200.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 25125,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s201.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 25271,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s202.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 25653,
+      "dur": 152,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s205.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 25805,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s206.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 25968,
+      "dur": 149,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s208.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 26117,
+      "dur": 118,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s209.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 26235,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s210.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 26321,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s211.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 26397,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s212.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 26530,
+      "dur": 100,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s213.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 26630,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s214.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 26735,
+      "dur": 165,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s215.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 26900,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s216.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 26960,
+      "dur": 234,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s217.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 27194,
+      "dur": 231,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s218.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 27425,
+      "dur": 231,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s220.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 27656,
+      "dur": 53,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s221.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 27709,
+      "dur": 189,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s222.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 27898,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s223.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 28031,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s224.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 28113,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s225.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 28967,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s219.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 29123,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s227.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 29175,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s228.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 29315,
+      "dur": 123,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s230.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 29438,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s231.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 29790,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s233.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 29855,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s234.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 29903,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s235.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 30059,
+      "dur": 209,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s236.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 30268,
+      "dur": 144,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s237.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 30412,
+      "dur": 58,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s238.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 30470,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s239.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 30590,
+      "dur": 115,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s240.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 30705,
+      "dur": 187,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s241.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 31192,
+      "dur": 94,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s245.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 31286,
+      "dur": 77,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s246.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 31363,
+      "dur": 212,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s247.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 31575,
+      "dur": 170,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s248.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 31745,
+      "dur": 88,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s249.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 31833,
+      "dur": 152,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s250.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 31985,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s251.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 32098,
+      "dur": 153,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s252.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 32251,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s253.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 32331,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s254.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 32403,
+      "dur": 149,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s255.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 32552,
+      "dur": 158,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s256.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 32710,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s257.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 32861,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s258.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 33094,
+      "dur": 102,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s259.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 33196,
+      "dur": 129,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s260.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 33325,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s261.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 33730,
+      "dur": 160,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s264.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 33890,
+      "dur": 183,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s265.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 34073,
+      "dur": 149,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s267.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 34222,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s268.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 34297,
+      "dur": 141,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s269.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 34438,
+      "dur": 88,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s270.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 34526,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s271.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 34593,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s272.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 34733,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s273.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 34875,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s274.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 34942,
+      "dur": 232,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s275.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 35414,
+      "dur": 106,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s278.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 35520,
+      "dur": 99,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s279.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 35619,
+      "dur": 126,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s280.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 35745,
+      "dur": 202,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s281.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 35947,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s282.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 36040,
+      "dur": 227,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s283.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 36267,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s284.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 36365,
+      "dur": 174,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s285.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 36826,
+      "dur": 100,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s286.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 36926,
+      "dur": 198,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s287.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 37124,
+      "dur": 152,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s288.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 37276,
+      "dur": 255,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s289.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 37531,
+      "dur": 222,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s291.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 37753,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s292.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 37827,
+      "dur": 53,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s293.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 37880,
+      "dur": 143,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s294.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 38023,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s295.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 38402,
+      "dur": 194,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s298.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 38596,
+      "dur": 209,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s299.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 38805,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s300.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 38933,
+      "dur": 71,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s301.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 39004,
+      "dur": 178,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s302.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 39182,
+      "dur": 182,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s303.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 39364,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s304.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 39444,
+      "dur": 53,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s305.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 39497,
+      "dur": 190,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s306.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 39687,
+      "dur": 81,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s307.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 39768,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s308.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 39892,
+      "dur": 85,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s309.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 39977,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s310.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 40117,
+      "dur": 229,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s311.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 40346,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s312.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 40420,
+      "dur": 123,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s313.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 40543,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s314.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 40636,
+      "dur": 133,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s315.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 40769,
+      "dur": 92,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s316.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 41161,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s320.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 41231,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s321.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 41377,
+      "dur": 158,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s322.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 41535,
+      "dur": 71,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s323.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 41606,
+      "dur": 253,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s324.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 41859,
+      "dur": 138,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s325.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 41997,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s326.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 42133,
+      "dur": 111,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s327.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 42244,
+      "dur": 150,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s329.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 42394,
+      "dur": 166,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s330.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 42560,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s331.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 42677,
+      "dur": 100,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s332.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 42777,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s333.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 42852,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s334.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 42992,
+      "dur": 121,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s335.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 43113,
+      "dur": 232,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s336.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 43345,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s337.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 43496,
+      "dur": 177,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s338.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 43673,
+      "dur": 167,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s339.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 43840,
+      "dur": 61,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s340.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 43901,
+      "dur": 111,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s341.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 44012,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s343.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 44110,
+      "dur": 125,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s344.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 44235,
+      "dur": 83,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s345.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 44318,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s346.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 44419,
+      "dur": 115,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s347.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 44534,
+      "dur": 91,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s348.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 44625,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s349.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 44726,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s351.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 44789,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s352.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 45215,
+      "dur": 165,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s353.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 45380,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s354.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 45522,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s355.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 45634,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s356.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 45764,
+      "dur": 239,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s357.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 46003,
+      "dur": 103,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s358.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 46106,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s359.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 46223,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s360.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 46289,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s361.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 46363,
+      "dur": 152,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s362.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 46515,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s363.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 46589,
+      "dur": 139,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s364.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 46728,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s365.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 46852,
+      "dur": 115,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s366.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 46967,
+      "dur": 152,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s367.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 47119,
+      "dur": 94,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s368.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 47573,
+      "dur": 135,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s373.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 47708,
+      "dur": 207,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s374.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 47915,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s375.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 47999,
+      "dur": 161,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s376.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 48160,
+      "dur": 114,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s377.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 48274,
+      "dur": 55,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s378.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 48329,
+      "dur": 81,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s379.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 48410,
+      "dur": 173,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s380.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 48583,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s381.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 48713,
+      "dur": 95,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s382.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 48808,
+      "dur": 114,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s383.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 48922,
+      "dur": 54,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s384.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 48976,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s385.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 49089,
+      "dur": 92,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s386.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 49181,
+      "dur": 147,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s387.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 49328,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s388.png",
+      "kb": 8,
+      "pip": false
+    },
+    {
+      "from": 49415,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s389.png",
+      "kb": 6,
+      "pip": false
+    },
+    {
+      "from": 50308,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s390.png",
+      "kb": 7,
+      "pip": false
+    },
+    {
+      "from": 50826,
+      "dur": 187,
+      "kind": "image",
+      "src": "img/mateo-las-humedades-casa_s391.png",
+      "kb": 8,
+      "pip": false
+    }
+  ],
+  "overlays": [
+    {
+      "from": 604,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "INTRODUCCIÓN",
+        "title": "Las 7 humedades de tu casa"
+      }
+    },
+    {
+      "from": 1925,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PRUEBA CLAVE",
+        "title": "La prueba del papel aluminio"
+      }
+    },
+    {
+      "from": 4613,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 4613,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 4827,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 1",
+        "title": "Condensación"
+      }
+    },
+    {
+      "from": 7703,
+      "dur": 180,
+      "comp": "DatoLateral",
+      "props": {
+        "theme": "taller",
+        "kicker": "Ventilar bien",
+        "valor": "10 min",
+        "texto": "dos ventanas opuestas, que el aire cruce",
+        "lado": "der"
+      }
+    },
+    {
+      "from": 10157,
+      "dur": 150,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "PELIGRO",
+        "text": "nunca vinagre con cloro"
+      }
+    },
+    {
+      "from": 11139,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 2",
+        "title": "Capilaridad desde el piso"
+      }
+    },
+    {
+      "from": 13578,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "EN SECO",
+        "text": "nunca lavarlo con agua"
+      }
+    },
+    {
+      "from": 17305,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 3",
+        "title": "Filtración lateral"
+      }
+    },
+    {
+      "from": 22592,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 4",
+        "title": "Goteras del techo"
+      }
+    },
+    {
+      "from": 28757,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 29123,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 5",
+        "title": "Caños con pérdida"
+      }
+    },
+    {
+      "from": 32921,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 6",
+        "title": "Humedad del baño"
+      }
+    },
+    {
+      "from": 36539,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "HUMEDAD 7",
+        "title": "Ventanas y puertas"
+      }
+    },
+    {
+      "from": 39687,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "DIAGNÓSTICO",
+        "title": "Cuando hay dos humedades juntas"
+      }
+    },
+    {
+      "from": 43466,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 1,
+        "text": "pintar sin saber el origen"
+      }
+    },
+    {
+      "from": 43810,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 2,
+        "text": "lavar el salitre con agua"
+      }
+    },
+    {
+      "from": 43939,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 3,
+        "text": "cloro para el moho"
+      }
+    },
+    {
+      "from": 44080,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 4,
+        "text": "tapar con cerámica"
+      }
+    },
+    {
+      "from": 44288,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 5,
+        "text": "parchar arriba de la mancha"
+      }
+    },
+    {
+      "from": 44504,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 6,
+        "text": "no ventilar en invierno"
+      }
+    },
+    {
+      "from": 44683,
+      "dur": 120,
+      "comp": "SelloError",
+      "props": {
+        "theme": "taller",
+        "label": "ERROR",
+        "num": 7,
+        "text": "pintar con la pared húmeda"
+      }
+    },
+    {
+      "from": 44869,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PLAN DE ACCIÓN",
+        "title": "El fin de semana, paso a paso"
+      }
+    },
+    {
+      "from": 48922,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "CIERRE",
+        "title": "Diagnostica antes de gastar"
+      }
+    },
+    {
+      "from": 49863,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    }
+  ],
+  "components": [
+    {
+      "from": 2001,
+      "dur": 270,
+      "comp": "Steps",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PRUEBA GRATIS",
+        "title": "La prueba del papel aluminio",
+        "steps": [
+          {
+            "title": "Pegás un cuadrado de 30 cm",
+            "sub": "con cinta, bien sellado en los 4 lados"
+          },
+          {
+            "title": "Esperás 48 horas",
+            "sub": "sin tocarlo"
+          },
+          {
+            "title": "Mirás de qué lado está mojado",
+            "sub": "afuera = condensación · abajo = la pared"
+          }
+        ]
+      }
+    },
+    {
+      "from": 2848,
+      "dur": 270,
+      "comp": "Escena3D",
+      "props": {
+        "theme": "taller",
+        "title": "Vapor que se pega a la pared",
+        "kicker": "Humedad 1",
+        "objetos": [
+          {
+            "tipo": "pared",
+            "etiqueta": "Pared fría"
+          }
+        ],
+        "efectos": [
+          "vapor",
+          "mancha"
+        ],
+        "camara": "acercamiento",
+        "fondo": "claro",
+        "entrada": "sube"
+      }
+    },
+    {
+      "from": 4861,
+      "dur": 330,
+      "comp": "GuiaPromo",
+      "props": {
+        "theme": "taller",
+        "src": "img/guia_mateo_biblioteca.png",
+        "title": "El paso a paso completo, para tu casa",
+        "puntos": [
+          "Cantidades exactas según tus metros",
+          "Paso a paso con tiempos de secado",
+          "Fichas para imprimir"
+        ],
+        "qr": "img/qr_mateo.png"
+      }
+    },
+    {
+      "from": 5361,
+      "dur": 240,
+      "comp": "BigNumberCard",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "EL DATO",
+        "value": 10,
+        "prefix": "+",
+        "suffix": " L",
+        "label": "de agua al aire por día, en una familia de 4"
+      }
+    },
+    {
+      "from": 12586,
+      "dur": 300,
+      "comp": "Pared3D",
+      "props": {
+        "theme": "taller",
+        "title": "Así sube la humedad",
+        "kicker": "Humedad 2 · capilaridad",
+        "problema": "salitre",
+        "etiqueta": "Salitre",
+        "note": "El agua sube del suelo y deja las sales arriba."
+      }
+    },
+    {
+      "from": 15249,
+      "dur": 270,
+      "comp": "Capas3D",
+      "props": {
+        "theme": "taller",
+        "title": "Un revoque que no chupa",
+        "kicker": "El truco del hidrófugo",
+        "base": "pared",
+        "capas": [
+          {
+            "label": "Ladrillo"
+          },
+          {
+            "label": "Revoque con hidrófugo"
+          },
+          {
+            "label": "Pintura"
+          }
+        ]
+      }
+    },
+    {
+      "from": 19354,
+      "dur": 300,
+      "comp": "Steps",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "LA RECETA",
+        "title": "Jabón + alumbre",
+        "steps": [
+          {
+            "title": "200 g de jabón en 4 L",
+            "sub": "agua caliente, una mano"
+          },
+          {
+            "title": "100 g de alumbre en 4 L",
+            "sub": "agua tibia, otra mano"
+          },
+          {
+            "title": "4 pasadas de cada una",
+            "sub": "alternando: jabón, alumbre"
+          }
+        ]
+      }
+    },
+    {
+      "from": 20489,
+      "dur": 270,
+      "comp": "Gota3D",
+      "props": {
+        "theme": "taller",
+        "title": "Una cera adentro del poro",
+        "kicker": "Por qué funciona",
+        "superficie": "sellada",
+        "etiqueta": "Ladrillo sellado"
+      }
+    },
+    {
+      "from": 22623,
+      "dur": 300,
+      "comp": "Techo3D",
+      "props": {
+        "theme": "taller",
+        "title": "El agua camina antes de gotear",
+        "kicker": "Humedad 4 · el techo",
+        "estado": "filtra",
+        "note": "La mancha de adentro no está debajo del agujero."
+      }
+    },
+    {
+      "from": 25383,
+      "dur": 270,
+      "comp": "Escena3D",
+      "props": {
+        "theme": "taller",
+        "title": "Grieta sellada con cola",
+        "kicker": "El remedio",
+        "objetos": [
+          {
+            "tipo": "losa"
+          },
+          {
+            "tipo": "balde",
+            "etiqueta": "Cemento + cola"
+          }
+        ],
+        "efectos": [
+          "grieta",
+          "sellar"
+        ],
+        "camara": "tresCuartos",
+        "fondo": "cielo",
+        "entrada": "cae"
+      }
+    },
+    {
+      "from": 29520,
+      "dur": 270,
+      "comp": "Escena3D",
+      "props": {
+        "theme": "taller",
+        "title": "Una gota por minuto, durante meses",
+        "kicker": "Humedad 5 · caños",
+        "objetos": [
+          {
+            "tipo": "cano"
+          },
+          {
+            "tipo": "pared"
+          }
+        ],
+        "efectos": [
+          "goteo",
+          "flujo",
+          "rayosx"
+        ],
+        "camara": "lateral",
+        "fondo": "plano",
+        "entrada": "pop"
+      }
+    },
+    {
+      "from": 30892,
+      "dur": 300,
+      "comp": "Steps",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PRUEBA DE ORO",
+        "title": "La prueba del medidor",
+        "steps": [
+          {
+            "title": "Anotás el número",
+            "sub": "o le sacás una foto"
+          },
+          {
+            "title": "2 horas sin abrir canillas",
+            "sub": "nadie usa agua"
+          },
+          {
+            "title": "¿Se movió?",
+            "sub": "hay un caño que pierde"
+          }
+        ]
+      }
+    },
+    {
+      "from": 33430,
+      "dur": 300,
+      "comp": "Bano3D",
+      "props": {
+        "theme": "taller",
+        "title": "El agua pasa por la junta",
+        "kicker": "Humedad 6 · el baño",
+        "estado": "filtra",
+        "etiqueta": "Pastina gastada"
+      }
+    },
+    {
+      "from": 35174,
+      "dur": 240,
+      "comp": "Presupuesto",
+      "props": {
+        "theme": "taller",
+        "titulo": "ARREGLO DEL BAÑO",
+        "items": [
+          {
+            "label": "Pastina con aditivo",
+            "price": "US$ 5"
+          },
+          {
+            "label": "Silicona antihongos",
+            "price": "US$ 3"
+          }
+        ],
+        "total": "US$ 8",
+        "nota": "para toda la ducha"
+      }
+    },
+    {
+      "from": 38132,
+      "dur": 270,
+      "comp": "Escena3D",
+      "props": {
+        "theme": "taller",
+        "title": "El goterón corta el agua",
+        "kicker": "Humedad 7 · ventanas",
+        "objetos": [
+          {
+            "tipo": "ventana"
+          },
+          {
+            "tipo": "pared"
+          }
+        ],
+        "efectos": [
+          "lluvia",
+          "goteo"
+        ],
+        "camara": "contrapicado",
+        "fondo": "noche",
+        "entrada": "desliza"
+      }
+    },
+    {
+      "from": 40861,
+      "dur": 300,
+      "comp": "Steps",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "EL ATAJO",
+        "title": "¿De dónde viene tu mancha?",
+        "steps": [
+          {
+            "title": "Cambia con el clima",
+            "sub": "viene de afuera: lluvia, techo, ventanas"
+          },
+          {
+            "title": "Cambia con lo que hacés",
+            "sub": "viene de adentro: condensación o baño"
+          },
+          {
+            "title": "Siempre igual",
+            "sub": "viene de abajo o de un caño"
+          }
+        ]
+      }
+    },
+    {
+      "from": 47213,
+      "dur": 360,
+      "comp": "Presupuesto",
+      "props": {
+        "theme": "taller",
+        "titulo": "TODO EL KIT",
+        "items": [
+          {
+            "label": "Vinagre blanco 1 L",
+            "price": "US$ 1"
+          },
+          {
+            "label": "Jabón + alumbre",
+            "price": "US$ 2"
+          },
+          {
+            "label": "Pastina con aditivo",
+            "price": "US$ 5"
+          },
+          {
+            "label": "Silicona + sellador",
+            "price": "US$ 6"
+          },
+          {
+            "label": "Hidrófugo",
+            "price": "US$ 3-5"
+          }
+        ],
+        "total": "< US$ 20",
+        "nota": "para frenar la humedad de años"
+      }
+    }
+  ]
+}
