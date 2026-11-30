@@ -81,5 +81,9 @@ jobs:
       - name: publicar mp4
         run: |
           gh release delete out-${{ inputs.slug }} --repo ${{ github.repository }} --yes --cleanup-tag || true
-          gh release create out-${{ inputs.slug }} --repo ${{ github.repository }} --title "out-${{ inputs.slug }}" --notes "frames $(cat frames.txt)/${{ inputs.total_frames }}" "${{ inputs.slug }}.mp4"
+          # GitHub no acepta assets de 2 GB o más: si el mp4 pasa de 1,9 GB se publica partido (.mp4.part000, .part001…) y render_nube.mjs lo une al bajarlo
+          F="${{ inputs.slug }}.mp4"
+          rm -rf chunks joined.mkv
+          if [ $(stat -c%s "$F") -gt 1990000000 ]; then split -b 1900m -d -a 3 "$F" "$F.part"; rm "$F"; fi
+          gh release create out-${{ inputs.slug }} --repo ${{ github.repository }} --title "out-${{ inputs.slug }}" --notes "frames $(cat frames.txt)/${{ inputs.total_frames }}" $(ls "$F"*)
         env: { GH_TOKEN: "${{ github.token }}" }
