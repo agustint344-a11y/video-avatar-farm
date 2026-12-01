@@ -1,0 +1,1310 @@
+{
+  "slug": "plomero-inodoro-deja-correr",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 18327,
+  "audioSrc": "plomero-inodoro-deja-correr.mp3",
+  "avatarSrc": "plomero-inodoro-deja-correr_avatar.mp4",
+  "avatarSegs": [
+    {
+      "from": 268,
+      "dur": 206,
+      "clip": 0
+    },
+    {
+      "from": 1052,
+      "dur": 160,
+      "clip": 206
+    },
+    {
+      "from": 3828,
+      "dur": 152,
+      "clip": 366
+    },
+    {
+      "from": 5954,
+      "dur": 157,
+      "clip": 518
+    },
+    {
+      "from": 6943,
+      "dur": 75,
+      "clip": 675
+    },
+    {
+      "from": 9049,
+      "dur": 287,
+      "clip": 750
+    },
+    {
+      "from": 11760,
+      "dur": 90,
+      "clip": 1037
+    },
+    {
+      "from": 14888,
+      "dur": 61,
+      "clip": 1127
+    },
+    {
+      "from": 17176,
+      "dur": 298,
+      "clip": 1188
+    },
+    {
+      "from": 17806,
+      "dur": 141,
+      "clip": 1486
+    },
+    {
+      "from": 18038,
+      "dur": 279,
+      "clip": 1627
+    }
+  ],
+  "broll": [
+    {
+      "from": 0,
+      "dur": 131,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s01.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 131,
+      "dur": 137,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s02.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 474,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s03.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 586,
+      "dur": 182,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s04.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 768,
+      "dur": 179,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s05.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 947,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s07.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 1212,
+      "dur": 168,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s09.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 1380,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s10.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 1452,
+      "dur": 131,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s11.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 1583,
+      "dur": 68,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s12.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 1651,
+      "dur": 255,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s13.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 1906,
+      "dur": 194,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s15.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 2100,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s16.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 2174,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s17.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 2260,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s18.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 2416,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s20.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 2491,
+      "dur": 139,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s21.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 2630,
+      "dur": 138,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s23.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 2768,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s24.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 2842,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s25.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 2917,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s26.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 3014,
+      "dur": 57,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s27.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 3071,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s28.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 3151,
+      "dur": 202,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s29.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 3353,
+      "dur": 77,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s30.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 3430,
+      "dur": 169,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s31.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 3599,
+      "dur": 229,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s32.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 3980,
+      "dur": 242,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s33.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 4222,
+      "dur": 148,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s35.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 4370,
+      "dur": 68,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s36.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 4438,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s37.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 4578,
+      "dur": 174,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s39.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 4752,
+      "dur": 181,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s40.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 4933,
+      "dur": 100,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s41.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 5033,
+      "dur": 103,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s42.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 5136,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s43.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 5208,
+      "dur": 91,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s44.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 5299,
+      "dur": 79,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s45.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 5378,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s46.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 5482,
+      "dur": 107,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s47.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 5589,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s48.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 5694,
+      "dur": 125,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s49.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 5819,
+      "dur": 135,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s50.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 6111,
+      "dur": 64,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s51.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 6175,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s52.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 6276,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s53.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 6432,
+      "dur": 129,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s54.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 6561,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s56.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 6613,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s57.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 6665,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s58.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 6724,
+      "dur": 219,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s59.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 7018,
+      "dur": 160,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s60.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 7178,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s62.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 7306,
+      "dur": 182,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s63.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 7488,
+      "dur": 157,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s64.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 7645,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s65.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 7781,
+      "dur": 138,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s66.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 7919,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s67.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 7986,
+      "dur": 106,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s136.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 8092,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s69.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 8168,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s70.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 8273,
+      "dur": 189,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s71.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 8462,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s72.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 8542,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s73.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 8678,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s74.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 8764,
+      "dur": 168,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s75.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 8932,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s77.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 9336,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s78.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 9418,
+      "dur": 121,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s79.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 9539,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s80.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 9598,
+      "dur": 51,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s81.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 9649,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s82.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 9742,
+      "dur": 102,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s83.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 9844,
+      "dur": 135,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s84.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 9979,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s85.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 10109,
+      "dur": 119,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s86.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 10228,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s87.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 10333,
+      "dur": 119,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s88.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 10452,
+      "dur": 130,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s89.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 10582,
+      "dur": 157,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s91.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 10739,
+      "dur": 230,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s92.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 10969,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s93.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 11051,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s94.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 11161,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s95.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 11220,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s96.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 11348,
+      "dur": 88,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s97.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 11436,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s98.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 11496,
+      "dur": 106,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s99.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 11602,
+      "dur": 158,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s100.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 11850,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s101.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 11906,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s102.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 12014,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s103.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 12119,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s104.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 12275,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s105.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 12395,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s107.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 12535,
+      "dur": 89,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s108.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 12624,
+      "dur": 174,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s109.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 12798,
+      "dur": 112,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s110.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 12910,
+      "dur": 153,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s111.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 13063,
+      "dur": 205,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s112.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 13268,
+      "dur": 64,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s114.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 13332,
+      "dur": 131,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s115.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 13463,
+      "dur": 181,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s117.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 13644,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s118.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 13710,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s119.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 13794,
+      "dur": 96,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s120.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 13890,
+      "dur": 228,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s121.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 14118,
+      "dur": 193,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s122.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 14311,
+      "dur": 55,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s123.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 14366,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s124.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 14464,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s125.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 14592,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s126.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 14696,
+      "dur": 69,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s127.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 14765,
+      "dur": 123,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s128.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 14949,
+      "dur": 125,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s129.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 15074,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s130.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 15184,
+      "dur": 188,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s131.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 15372,
+      "dur": 107,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s132.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 15479,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s133.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 15527,
+      "dur": 79,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s134.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 15606,
+      "dur": 106,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s135.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 15712,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s137.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 15772,
+      "dur": 73,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s138.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 15845,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s139.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 15950,
+      "dur": 89,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s140.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 16039,
+      "dur": 132,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s141.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 16171,
+      "dur": 161,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s142.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 16332,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s143.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 16414,
+      "dur": 122,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s144.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 16536,
+      "dur": 128,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s145.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 16664,
+      "dur": 147,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s146.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 16811,
+      "dur": 79,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s147.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 16890,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s148.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 16966,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s149.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 17029,
+      "dur": 147,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s150.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 17474,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s151.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 17541,
+      "dur": 265,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s152.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 17947,
+      "dur": 91,
+      "kind": "image",
+      "src": "img/plomero-inodoro-deja-correr_s153.png",
+      "kb": 5,
+      "pip": false
+    }
+  ],
+  "overlays": [
+    {
+      "from": 5,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "INTRO",
+        "title": "Por qué tu inodoro no deja de correr"
+      }
+    },
+    {
+      "from": 2370,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "RAZÓN 1 DE 4",
+        "title": "Nivel de agua muy alto"
+      }
+    },
+    {
+      "from": 4222,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_plomero.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo el Plomero",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 4222,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_plomero.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo el Plomero",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 5819,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "RAZÓN 2 DE 4",
+        "title": "El sapo gastado o con fuga"
+      }
+    },
+    {
+      "from": 9105,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_plomero.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo el Plomero",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 10228,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "RAZÓN 3 DE 4",
+        "title": "Cadena mal ajustada"
+      }
+    },
+    {
+      "from": 11602,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "RAZÓN 4 DE 4",
+        "title": "Válvula de llenado gastada"
+      }
+    },
+    {
+      "from": 14888,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "BONUS",
+        "title": "Cambia la válvula en 60 segundos"
+      }
+    },
+    {
+      "from": 16966,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "CIERRE",
+        "title": "La guía completa y despedida"
+      }
+    },
+    {
+      "from": 17414,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_plomero.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo el Plomero",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 18257,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_plomero.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo el Plomero",
+        "hint": "apunta la cámara 📷"
+      }
+    }
+  ],
+  "components": []
+}
