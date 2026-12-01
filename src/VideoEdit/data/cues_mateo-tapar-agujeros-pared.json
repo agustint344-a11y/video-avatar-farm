@@ -1,0 +1,1909 @@
+{
+  "slug": "mateo-tapar-agujeros-pared",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 27291,
+  "audioSrc": "mateo-tapar-agujeros-pared.mp3",
+  "avatarSrc": "mateo-tapar-agujeros-pared_avatar.mp4",
+  "avatarSegs": [
+    {
+      "from": 1135,
+      "dur": 108,
+      "clip": 0
+    },
+    {
+      "from": 3602,
+      "dur": 790,
+      "clip": 108
+    },
+    {
+      "from": 10286,
+      "dur": 121,
+      "clip": 898
+    },
+    {
+      "from": 12676,
+      "dur": 84,
+      "clip": 1019
+    },
+    {
+      "from": 17576,
+      "dur": 665,
+      "clip": 1103
+    },
+    {
+      "from": 21220,
+      "dur": 113,
+      "clip": 1768
+    },
+    {
+      "from": 23431,
+      "dur": 123,
+      "clip": 1881
+    },
+    {
+      "from": 26070,
+      "dur": 409,
+      "clip": 2004
+    },
+    {
+      "from": 26821,
+      "dur": 461,
+      "clip": 2413
+    }
+  ],
+  "broll": [
+    {
+      "from": 0,
+      "dur": 220,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s01.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 220,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s02.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 286,
+      "dur": 201,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s03.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 487,
+      "dur": 174,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s04.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 661,
+      "dur": 173,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s05.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 834,
+      "dur": 101,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s06.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 935,
+      "dur": 200,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s07.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 1243,
+      "dur": 155,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s08.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 1398,
+      "dur": 111,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s09.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 1509,
+      "dur": 143,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s10.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 1652,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s11.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 1772,
+      "dur": 92,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s12.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 1864,
+      "dur": 205,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s13.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 2069,
+      "dur": 136,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s15.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 2205,
+      "dur": 212,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s16.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 2417,
+      "dur": 69,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s17.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 2486,
+      "dur": 93,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s18.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 2579,
+      "dur": 233,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s19.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 2812,
+      "dur": 116,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s20.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 2928,
+      "dur": 197,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s21.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 3125,
+      "dur": 183,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s23.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 3308,
+      "dur": 78,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s24.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 3386,
+      "dur": 165,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s25.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 3551,
+      "dur": 51,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s26.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 4392,
+      "dur": 20,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s27.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 4742,
+      "dur": 185,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s31.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 4927,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s34.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 5040,
+      "dur": 103,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s36.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 5143,
+      "dur": 143,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s37.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 5286,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s38.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 5406,
+      "dur": 122,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s39.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 5528,
+      "dur": 53,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s41.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 5581,
+      "dur": 108,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s42.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 5689,
+      "dur": 91,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s43.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 5780,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s44.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 5850,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s45.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 5990,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s47.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 6088,
+      "dur": 69,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s48.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 6157,
+      "dur": 95,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s49.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 6252,
+      "dur": 157,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s50.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 6409,
+      "dur": 190,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s51.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 6599,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s52.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 6696,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s54.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 6748,
+      "dur": 148,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s55.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 6896,
+      "dur": 64,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s56.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 6960,
+      "dur": 50,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s57.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 7010,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s58.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 7156,
+      "dur": 189,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s59.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 7345,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s60.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 7404,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s61.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 7501,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s63.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 7643,
+      "dur": 122,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s64.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 7765,
+      "dur": 85,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s65.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 7850,
+      "dur": 118,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s66.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 7968,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s67.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 8081,
+      "dur": 141,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s68.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 8222,
+      "dur": 119,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s69.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 8341,
+      "dur": 149,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s70.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 8490,
+      "dur": 240,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s71.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 8730,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s72.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 8854,
+      "dur": 142,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s74.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 8996,
+      "dur": 107,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s75.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 9103,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s76.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 9212,
+      "dur": 114,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s77.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 9326,
+      "dur": 71,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s78.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 9397,
+      "dur": 58,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s79.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 9455,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s80.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 9522,
+      "dur": 58,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s81.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 9580,
+      "dur": 76,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s82.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 9656,
+      "dur": 184,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s83.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 9840,
+      "dur": 157,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s84.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 9997,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s85.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 10084,
+      "dur": 202,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s86.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 10407,
+      "dur": 55,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s87.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 10462,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s88.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 10525,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s89.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 10600,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s90.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 10686,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s91.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 10832,
+      "dur": 227,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s92.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 11059,
+      "dur": 124,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s93.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 11183,
+      "dur": 67,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s94.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 11250,
+      "dur": 110,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s95.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 11360,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s96.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 11423,
+      "dur": 153,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s97.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 11576,
+      "dur": 126,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s98.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 11702,
+      "dur": 144,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s99.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 11846,
+      "dur": 170,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s100.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 12016,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s101.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 12156,
+      "dur": 79,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s103.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 12235,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s104.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 12295,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s105.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 12379,
+      "dur": 129,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s106.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 12508,
+      "dur": 168,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s107.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 12760,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s108.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 12830,
+      "dur": 62,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s109.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 12892,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s110.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 12990,
+      "dur": 140,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s111.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 13130,
+      "dur": 125,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s112.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 13255,
+      "dur": 54,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s114.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 13309,
+      "dur": 137,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s115.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 13446,
+      "dur": 59,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s116.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 13505,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s117.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 13570,
+      "dur": 61,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s118.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 13631,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s119.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 13687,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s120.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 13750,
+      "dur": 72,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s121.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 13822,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s122.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 13874,
+      "dur": 212,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s123.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 14086,
+      "dur": 75,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s126.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 14161,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s127.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 14213,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s128.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 14300,
+      "dur": 62,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s129.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 14362,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s130.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 14471,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s131.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 14591,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s132.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 14651,
+      "dur": 120,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s133.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 14771,
+      "dur": 115,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s134.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 14886,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s135.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 14995,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s136.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 15061,
+      "dur": 90,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s137.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 15151,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s138.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 15214,
+      "dur": 114,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s139.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 15328,
+      "dur": 199,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s140.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 15527,
+      "dur": 192,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s141.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 15719,
+      "dur": 159,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s142.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 15878,
+      "dur": 147,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s143.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 16025,
+      "dur": 97,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s144.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 16122,
+      "dur": 134,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s145.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 16256,
+      "dur": 89,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s146.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 16345,
+      "dur": 129,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s147.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 16474,
+      "dur": 48,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s148.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 16522,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s149.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 16685,
+      "dur": 74,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s150.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 16759,
+      "dur": 191,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s151.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 16950,
+      "dur": 98,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s152.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 17048,
+      "dur": 131,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s153.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 17179,
+      "dur": 137,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s154.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 17316,
+      "dur": 58,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s155.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 17374,
+      "dur": 103,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s156.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 17477,
+      "dur": 99,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s157.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 18241,
+      "dur": 17,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s158.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 18588,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s160.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 18653,
+      "dur": 86,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s161.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 18739,
+      "dur": 135,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s162.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 18874,
+      "dur": 186,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s163.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 19060,
+      "dur": 105,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s164.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 19165,
+      "dur": 95,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s165.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 19260,
+      "dur": 143,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s166.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 19403,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s167.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 19483,
+      "dur": 186,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s168.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 19669,
+      "dur": 102,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s169.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 19771,
+      "dur": 52,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s170.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 19823,
+      "dur": 156,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s171.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 19979,
+      "dur": 113,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s172.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 20092,
+      "dur": 85,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s173.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 20177,
+      "dur": 89,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s174.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 20266,
+      "dur": 224,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s175.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 20490,
+      "dur": 127,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s176.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 20617,
+      "dur": 94,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s177.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 20711,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s178.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 20767,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s179.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 20930,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s180.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 21010,
+      "dur": 80,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s181.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 21090,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s182.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 21160,
+      "dur": 60,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s183.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 21333,
+      "dur": 79,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s184.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 21412,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s185.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 21468,
+      "dur": 78,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s186.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 21546,
+      "dur": 90,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s187.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 21636,
+      "dur": 70,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s188.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 21706,
+      "dur": 217,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s189.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 21923,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s190.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 22027,
+      "dur": 81,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s191.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 22108,
+      "dur": 90,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s192.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 22198,
+      "dur": 100,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s193.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 22298,
+      "dur": 155,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s194.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 22453,
+      "dur": 171,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s195.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 22624,
+      "dur": 146,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s197.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 22770,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s198.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 22874,
+      "dur": 126,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s199.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 23000,
+      "dur": 188,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s200.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 23188,
+      "dur": 66,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s201.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 23254,
+      "dur": 177,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s202.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 23554,
+      "dur": 151,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s203.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 23705,
+      "dur": 122,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s204.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 23827,
+      "dur": 162,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s205.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 23989,
+      "dur": 84,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s207.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 24073,
+      "dur": 82,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s208.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 24155,
+      "dur": 90,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s209.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 24245,
+      "dur": 56,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s210.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 24301,
+      "dur": 114,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s211.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 24415,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s212.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 24478,
+      "dur": 187,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s213.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 24665,
+      "dur": 191,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s214.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 24856,
+      "dur": 116,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s215.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 24972,
+      "dur": 104,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s216.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 25076,
+      "dur": 183,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s217.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 25259,
+      "dur": 163,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s218.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 25422,
+      "dur": 185,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s219.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 25607,
+      "dur": 87,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s221.png",
+      "kb": 1,
+      "pip": false
+    },
+    {
+      "from": 25694,
+      "dur": 117,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s222.png",
+      "kb": 2,
+      "pip": false
+    },
+    {
+      "from": 25811,
+      "dur": 194,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s223.png",
+      "kb": 3,
+      "pip": false
+    },
+    {
+      "from": 26005,
+      "dur": 65,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s224.png",
+      "kb": 4,
+      "pip": false
+    },
+    {
+      "from": 26479,
+      "dur": 63,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s225.png",
+      "kb": 5,
+      "pip": false
+    },
+    {
+      "from": 26542,
+      "dur": 109,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s226.png",
+      "kb": 0,
+      "pip": false
+    },
+    {
+      "from": 26651,
+      "dur": 170,
+      "kind": "image",
+      "src": "img/mateo-tapar-agujeros-pared_s227.png",
+      "kb": 1,
+      "pip": false
+    }
+  ],
+  "overlays": [
+    {
+      "from": 2,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "INTRO",
+        "title": "El error que arruina los arreglos"
+      }
+    },
+    {
+      "from": 1235,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 1",
+        "title": "Agujeros con taco plástico"
+      }
+    },
+    {
+      "from": 3833,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 4220,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 8081,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 3",
+        "title": "Cómo preparar la masilla en polvo"
+      }
+    },
+    {
+      "from": 12752,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 4",
+        "title": "La masilla ultraliviana"
+      }
+    },
+    {
+      "from": 13687,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PRUEBA",
+        "title": "Comparamos los resultados"
+      }
+    },
+    {
+      "from": 14995,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 5",
+        "title": "Tapar grietas finas"
+      }
+    },
+    {
+      "from": 19669,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 6",
+        "title": "Imperfecciones grandes en la pared"
+      }
+    },
+    {
+      "from": 21325,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 7",
+        "title": "Agujeros grandes sin respaldo"
+      }
+    },
+    {
+      "from": 23431,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "PASO 8",
+        "title": "Cómo lijar la masilla"
+      }
+    },
+    {
+      "from": 26005,
+      "dur": 135,
+      "comp": "SectionTitle",
+      "props": {
+        "theme": "taller",
+        "eyebrow": "CIERRE",
+        "title": "Resumen y recomendaciones"
+      }
+    },
+    {
+      "from": 26070,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 26404,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    },
+    {
+      "from": 26651,
+      "dur": 210,
+      "comp": "QRTag",
+      "props": {
+        "theme": "taller",
+        "corner": "bl",
+        "src": "img/qr_mateo.png",
+        "eyebrow": "ESCANEA EL CÓDIGO",
+        "label": "Guías de Mateo Arregla",
+        "hint": "apunta la cámara 📷"
+      }
+    }
+  ],
+  "components": [
+    {
+      "from": 4412,
+      "dur": 330,
+      "comp": "GuiaPromo",
+      "props": {
+        "theme": "taller",
+        "src": "img/guia_mateo_biblioteca.png",
+        "title": "El paso a paso completo, para tu casa",
+        "puntos": [
+          "Cantidades exactas según tus metros",
+          "Paso a paso con tiempos de secado",
+          "Fichas para imprimir"
+        ],
+        "qr": "img/qr_mateo.png"
+      }
+    },
+    {
+      "from": 18258,
+      "dur": 330,
+      "comp": "GuiaPromo",
+      "props": {
+        "theme": "taller",
+        "src": "img/guia_mateo_calcs.png",
+        "eyebrow": "LAS CALCULADORAS DEL MAESTRO",
+        "title": "Cuánto comprar, sin sacar cuentas",
+        "puntos": [
+          "Pones el largo y el ancho",
+          "Te dice cuánto material comprar",
+          "No compras de más"
+        ],
+        "foot": "En la descripción, el comentario fijado y el QR",
+        "qr": "img/qr_mateo.png"
+      }
+    }
+  ]
+}
